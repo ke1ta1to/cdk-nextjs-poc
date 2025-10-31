@@ -1,0 +1,6 @@
+packages:
+  - www
+
+onlyBuiltDependencies:
+  - sharp
+  - unrs-resolver
