@@ -26,6 +26,9 @@ importers:
       aws-cdk:
         specifier: 2.1031.1
         version: 2.1031.1
+      cdk-nextjs-standalone:
+        specifier: ^4.3.0
+        version: 4.3.0(aws-cdk-lib@2.215.0(constructs@10.4.2))(constructs@10.4.2)
       jest:
         specifier: ^29.7.0
         version: 29.7.0(@types/node@22.7.9)(ts-node@10.9.2(@types/node@22.7.9)(typescript@5.6.3))
@@ -1167,6 +1170,13 @@ packages:
 
   caniuse-lite@1.0.30001752:
     resolution: {integrity: sha512-vKUk7beoukxE47P5gcVNKkDRzXdVofotshHwfR9vmpeFKxmI5PBpgOMC18LUJUA/DvJ70Y7RveasIBraqsyO/g==}
+
+  cdk-nextjs-standalone@4.3.0:
+    resolution: {integrity: sha512-Zjct2Eu6tCHeo4PsydiljYQJHnZ7ry+jKDq5ByA55ZwYVAgm1H/gNiEOEApdaazzfu3R1+lodZZ6bXNFUDG04A==}
+    engines: {node: '>= 18.18.0'}
+    peerDependencies:
+      aws-cdk-lib: ^2.131.0
+      constructs: ^10.0.5
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -4045,6 +4055,11 @@ snapshots:
   camelcase@6.3.0: {}
 
   caniuse-lite@1.0.30001752: {}
+
+  cdk-nextjs-standalone@4.3.0(aws-cdk-lib@2.215.0(constructs@10.4.2))(constructs@10.4.2):
+    dependencies:
+      aws-cdk-lib: 2.215.0(constructs@10.4.2)
+      constructs: 10.4.2
 
   chalk@4.1.2:
     dependencies:
