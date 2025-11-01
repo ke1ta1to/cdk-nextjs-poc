@@ -8,6 +8,7 @@ export class InfraStack extends cdk.Stack {
 
     const nextjs = new Nextjs(this, "Nextjs", {
       nextjsPath: "../www",
+      skipBuild: true,
     });
 
     new cdk.CfnOutput(this, "NextjsUrl", {
